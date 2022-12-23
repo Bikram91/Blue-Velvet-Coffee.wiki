@@ -42,5 +42,14 @@
       }
     }
   }
+    ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Invalid email or password"],
+    signup: ["Invalid email or password"],
+    reviewForm: ["Missing field(s) in review"]
+  },
+  session: { currentUserId: 1 }
 }
 ```
