@@ -16,6 +16,7 @@
 * `email` constraints to be indexed and unique
 * `has_many reviews`
 
+
 ### `cart`
 
 | **column name** | **integer** |           **details**          |
@@ -45,4 +46,25 @@
 |   `updated_at`  |   datetime  |        not null       |
 
 * `has_many reviews`
+
+
+### `reviews`
+
+|  **column name**  | **integer** |        **details**             |
+|:-----------------:|:-----------:|:------------------------------:|
+|      `id`         |    bigint   |   not null, primary key        |
+|      `title`      |    string   |          not null              |
+|      `body`       |    text     |          not null              |
+|      `rating`     |    integer  |          not null              |
+|    `product_id`   |    integer  | not null, indexed, foreign key |
+|    `reviewer_id`  | integer     | not null, indexed, foreign key |
+|    `created_at`   |   datetime  |          not null              |
+|    `updated_at`   |   datetime  |          not null              |
+
+* index on `product_id`
+* index on `reveiwer_id`
+* `product_id` references `products`
+* `reviewer_id` references `users`
+* `belongs_to product`
+* `belongs_to reviewer`
 
