@@ -16,7 +16,7 @@
 * `email` constraints to be indexed and unique
 * `has_many reviews`
 
-### `cart_table`
+### `cart`
 
 | **column name** | **integer** |           **details**          |
 |:---------------:|:-----------:|:------------------------------:|
@@ -31,7 +31,7 @@
 * `customer_id` references `users`
 * `product_id` references `products`
 
-### product_table
+### product
 
 | **column name** | **integer** |      **details**      |
 |:---------------:|:-----------:|:---------------------:|
